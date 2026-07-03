@@ -1,4 +1,4 @@
-# Environmental Research Agent (Web App)
+# Environmental Research Agent (Web App) - Deployed (https://daily-weather-activity-28hjzxk54ryawyxbgzfru4.streamlit.app/)
 
 A live web app that helps you plan outdoor activities by checking real-time environmental conditions. Type what you're planning and where, and an AI agent decides what data it needs, fetches it live, and gives you practical advice, all in your browser.
 
